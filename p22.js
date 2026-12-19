@@ -1,0 +1,1 @@
+S.ativa&&S.login&&"aluna"===S.login.tipo&&(view="treinar");render();S.login&&sincronizar(!0);setInterval(()=>{S.login&&navigator.onLine&&!S.ativa&&sincronizar(!0)},12e4);"serviceWorker"in navigator&&"https:"===location.protocol&&navigator.serviceWorker.register("sw.js").catch(()=>{});
